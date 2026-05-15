@@ -1,0 +1,4 @@
+# Task 3 – Flask Mini Web App Dependencies
+# Install with: pip install -r requirements.txt
+
+flask==3.0.3

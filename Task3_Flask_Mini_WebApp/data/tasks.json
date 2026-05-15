@@ -1,0 +1,40 @@
+[
+    {
+        "id": 1,
+        "title": "Set up Flask project structure",
+        "description": "Create app.py, templates, static folders and all required files.",
+        "priority": "high",
+        "category": "Setup",
+        "status": "completed",
+        "created_at": "2026-05-15 09:00",
+        "completed_at": "2026-05-15 09:30"
+    },
+    {
+        "id": 2,
+        "title": "Build Task Dashboard UI",
+        "description": "Design the index.html with stat cards and task list using dark theme CSS.",
+        "priority": "high",
+        "category": "Frontend",
+        "status": "completed",
+        "created_at": "2026-05-15 09:35",
+        "completed_at": "2026-05-15 10:15"
+    },
+    {
+        "id": 3,
+        "title": "Write README documentation",
+        "description": "Document all features, setup steps, and sample output for GitHub.",
+        "priority": "medium",
+        "category": "Documentation",
+        "status": "pending",
+        "created_at": "2026-05-15 10:20"
+    },
+    {
+        "id": 4,
+        "title": "Take screenshots for submission",
+        "description": "Capture all pages: dashboard, add task form, about page, and error pages.",
+        "priority": "low",
+        "category": "Submission",
+        "status": "pending",
+        "created_at": "2026-05-15 10:25"
+    }
+]

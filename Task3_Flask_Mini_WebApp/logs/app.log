@@ -1,0 +1,33 @@
+# Task 3 Flask Mini Web App – Placeholder log file
+# Auto-generated and updated by app.py at runtime
+2026-05-15 17:00:05 | INFO | Flask Mini Web App started.
+2026-05-15 17:00:57 | INFO | Flask Mini Web App started.
+2026-05-15 17:00:57 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.22.118.200:5000
+2026-05-15 17:00:57 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-15 17:00:57 | INFO |  * Restarting with watchdog (windowsapi)
+2026-05-15 17:00:58 | INFO | Flask Mini Web App started.
+2026-05-15 17:00:58 | WARNING |  * Debugger is active!
+2026-05-15 17:00:58 | INFO |  * Debugger PIN: 115-142-882
+2026-05-15 17:01:26 | INFO | Index page loaded. Total tasks: 4
+2026-05-15 17:01:26 | INFO | 127.0.0.1 - - [15/May/2026 17:01:26] "GET / HTTP/1.1" 200 -
+2026-05-15 17:01:27 | INFO | 127.0.0.1 - - [15/May/2026 17:01:27] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-05-15 17:01:27 | INFO | 127.0.0.1 - - [15/May/2026 17:01:27] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-05-15 17:01:28 | WARNING | 404 error: http://127.0.0.1:5000/favicon.ico
+2026-05-15 17:01:28 | INFO | 127.0.0.1 - - [15/May/2026 17:01:28] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-15 17:01:35 | INFO | 127.0.0.1 - - [15/May/2026 17:01:35] "GET /add HTTP/1.1" 200 -
+2026-05-15 17:01:35 | INFO | 127.0.0.1 - - [15/May/2026 17:01:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:01:35 | INFO | 127.0.0.1 - - [15/May/2026 17:01:35] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-05-15 17:01:49 | INFO | Index page loaded. Total tasks: 4
+2026-05-15 17:01:49 | INFO | 127.0.0.1 - - [15/May/2026 17:01:49] "GET / HTTP/1.1" 200 -
+2026-05-15 17:01:49 | INFO | 127.0.0.1 - - [15/May/2026 17:01:49] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:01:49 | INFO | 127.0.0.1 - - [15/May/2026 17:01:49] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-05-15 17:02:01 | INFO | 127.0.0.1 - - [15/May/2026 17:02:01] "GET /add HTTP/1.1" 200 -
+2026-05-15 17:02:01 | INFO | 127.0.0.1 - - [15/May/2026 17:02:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:02:01 | INFO | 127.0.0.1 - - [15/May/2026 17:02:01] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-05-15 17:02:09 | INFO | About page visited.
+2026-05-15 17:02:09 | INFO | 127.0.0.1 - - [15/May/2026 17:02:09] "GET /about HTTP/1.1" 200 -
+2026-05-15 17:02:09 | INFO | 127.0.0.1 - - [15/May/2026 17:02:09] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-05-15 17:02:09 | INFO | 127.0.0.1 - - [15/May/2026 17:02:09] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -

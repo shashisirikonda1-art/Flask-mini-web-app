@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}TaskFlow – About{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div class="page-header-content">
+        <h1 class="page-title">ℹ️ About TaskFlow</h1>
+        <p class="page-subtitle">Flask Mini Web App – Task 3</p>
+    </div>
+</div>
+
+<div class="about-grid">
+    <div class="about-card">
+        <div class="about-icon">🎯</div>
+        <h3>Project Overview</h3>
+        <p>TaskFlow is a mini web application built with Python Flask. It demonstrates core Flask concepts including routing, templates, forms, flash messages, and JSON-based data persistence.</p>
+    </div>
+    <div class="about-card">
+        <div class="about-icon">⚙️</div>
+        <h3>Technologies Used</h3>
+        <ul class="tech-list">
+            <li>🐍 Python 3</li>
+            <li>🌶️ Flask Framework</li>
+            <li>🎨 Jinja2 Templating</li>
+            <li>💾 JSON Data Storage</li>
+            <li>🪵 Python Logging</li>
+            <li>🎨 Custom CSS3</li>
+            <li>⚡ Vanilla JavaScript</li>
+        </ul>
+    </div>
+    <div class="about-card">
+        <div class="about-icon">✨</div>
+        <h3>Features</h3>
+        <ul class="tech-list">
+            <li>✅ Add / Complete / Delete tasks</li>
+            <li>📊 Dashboard with stats</li>
+            <li>🔥 Priority levels (Low / Medium / High)</li>
+            <li>🗂 Custom task categories</li>
+            <li>💾 Persistent JSON storage</li>
+            <li>🪵 Full logging to file</li>
+            <li>📱 Responsive dark UI</li>
+        </ul>
+    </div>
+    <div class="about-card">
+        <div class="about-icon">🔗</div>
+        <h3>Project Links</h3>
+        <ul class="tech-list">
+            <li>📁 <a href="https://github.com/yourusername/flask-mini-webapp" target="_blank">GitHub Repository</a></li>
+            <li>📄 <a href="#" target="_blank">Documentation</a></li>
+        </ul>
+        <br/>
+        <p class="author-tag">Built by <strong>Your Name</strong> · 2026</p>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% block title %}TaskFlow – Dashboard{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div class="page-header-content">
+        <h1 class="page-title">📋 Task Dashboard</h1>
+        <p class="page-subtitle">Manage all your tasks in one place</p>
+    </div>
+    <a href="{{ url_for('add_task') }}" class="btn btn-primary">➕ New Task</a>
+</div>
+
+<!-- ── Stats Cards ── -->
+<div class="stats-grid">
+    <div class="stat-card stat-total">
+        <div class="stat-icon">📦</div>
+        <div class="stat-info">
+            <span class="stat-number">{{ total }}</span>
+            <span class="stat-label">Total Tasks</span>
+        </div>
+    </div>
+    <div class="stat-card stat-pending">
+        <div class="stat-icon">⏳</div>
+        <div class="stat-info">
+            <span class="stat-number">{{ pending }}</span>
+            <span class="stat-label">Pending</span>
+        </div>
+    </div>
+    <div class="stat-card stat-done">
+        <div class="stat-icon">✅</div>
+        <div class="stat-info">
+            <span class="stat-number">{{ completed }}</span>
+            <span class="stat-label">Completed</span>
+        </div>
+    </div>
+</div>
+
+<!-- ── Task List ── -->
+{% if tasks %}
+<div class="task-list">
+    {% for task in tasks | sort(attribute='id', reverse=True) %}
+    <div class="task-card {% if task.status == 'completed' %}task-done{% endif %}" id="task-{{ task.id }}">
+
+        <!-- Priority Badge -->
+        <span class="priority-badge priority-{{ task.priority }}">{{ task.priority | capitalize }}</span>
+
+        <div class="task-body">
+            <div class="task-main">
+                <h3 class="task-title {% if task.status == 'completed' %}strikethrough{% endif %}">
+                    {{ task.title }}
+                </h3>
+                {% if task.description %}
+                <p class="task-desc">{{ task.description }}</p>
+                {% endif %}
+            </div>
+
+            <div class="task-meta">
+                <span class="meta-tag">🗂 {{ task.category }}</span>
+                <span class="meta-tag">🕐 {{ task.created_at }}</span>
+                {% if task.status == 'completed' and task.completed_at is defined %}
+                <span class="meta-tag meta-done">✅ Done: {{ task.completed_at }}</span>
+                {% endif %}
+            </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="task-actions">
+            {% if task.status == 'pending' %}
+            <a href="{{ url_for('complete_task', task_id=task.id) }}"
+               class="btn btn-success btn-sm"
+               title="Mark as complete">✔ Complete</a>
+            {% else %}
+            <span class="badge-done">Completed</span>
+            {% endif %}
+
+            <a href="{{ url_for('delete_task', task_id=task.id) }}"
+               class="btn btn-danger btn-sm"
+               onclick="return confirm('Delete this task?')"
+               title="Delete task">🗑 Delete</a>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+{% else %}
+<!-- Empty State -->
+<div class="empty-state">
+    <div class="empty-icon">📭</div>
+    <h2>No tasks yet!</h2>
+    <p>Click <strong>New Task</strong> to get started.</p>
+    <a href="{{ url_for('add_task') }}" class="btn btn-primary">➕ Add Your First Task</a>
+</div>
+{% endif %}
+{% endblock %}
